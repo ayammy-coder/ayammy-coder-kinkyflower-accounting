@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-05T07:58:13.372698+09:00",
-  "count": 1322,
+  "updated_at": "2026-12-06T07:34:49.265412+09:00",
+  "count": 1319,
   "transactions": [
+    {
+      "squareId": "Ib80sjVD6FvtvKy8kHcLZgqSkpQZY",
+      "date": "2026-12-05",
+      "amount": 13200,
+      "category": "売上",
+      "sq_category": "flower",
+      "sq_breakdown": {
+        "flower": 13200,
+        "coffee": 0,
+        "other": 0
+      },
+      "payment_method": "other",
+      "items": [
+        "お花"
+      ],
+      "description": "お花",
+      "source": "Square"
+    },
+    {
+      "squareId": "aIW88gfgshSk42UMmXaumAYcMySZY",
+      "date": "2026-12-05",
+      "amount": 750,
+      "category": "売上",
+      "sq_category": "other",
+      "sq_breakdown": {
+        "flower": 0,
+        "coffee": 0,
+        "other": 750
+      },
+      "payment_method": "cash",
+      "items": [
+        "チーズケーキ",
+        "ソフトくりぃむ"
+      ],
+      "description": "チーズケーキ、ソフトくりぃむ",
+      "source": "Square"
+    },
+    {
+      "squareId": "yI0CgP8UyMoHh43Ct7D1dOtRc79YY",
+      "date": "2026-12-05",
+      "amount": 350,
+      "category": "売上",
+      "sq_category": "other",
+      "sq_breakdown": {
+        "flower": 0,
+        "coffee": 0,
+        "other": 350
+      },
+      "payment_method": "cash",
+      "items": [
+        "ソフトくりぃむ"
+      ],
+      "description": "ソフトくりぃむ",
+      "source": "Square"
+    },
     {
       "squareId": "S6r71O4NixTWTInhDmiMqnYueQDZY",
       "date": "2026-12-04",
@@ -23923,114 +23978,6 @@
         "お花"
       ],
       "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "bfzLRPHE3cafFe9X67Wa92arnXbZY",
-      "date": "2026-06-08",
-      "amount": 440,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 440,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "other",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "Ne6DaigZaFQ6QSf8qBDjPe4FcgOZY",
-      "date": "2026-06-08",
-      "amount": 1000,
-      "category": "売上",
-      "sq_category": "coffee",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 1000,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "TODAY'S COFFEE"
-      ],
-      "description": "TODAY'S COFFEE",
-      "source": "Square"
-    },
-    {
-      "squareId": "fxP95PMchPSK6b3y85n7HvUwp6CZY",
-      "date": "2026-06-08",
-      "amount": 500,
-      "category": "売上",
-      "sq_category": "coffee",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 500,
-        "other": 0
-      },
-      "payment_method": "other",
-      "items": [
-        "TODAY'S COFFEE"
-      ],
-      "description": "TODAY'S COFFEE",
-      "source": "Square"
-    },
-    {
-      "squareId": "jjXvUozjFb5w0niqPjUvzBDhIt9YY",
-      "date": "2026-06-08",
-      "amount": 16500,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 16500,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "DHRdlXCQxuk2noyGoawhUnppKhIZY",
-      "date": "2026-06-08",
-      "amount": 3300,
-      "category": "売上",
-      "sq_category": "other",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 0,
-        "other": 3300
-      },
-      "payment_method": "cash",
-      "items": [
-        "観葉植物"
-      ],
-      "description": "観葉植物",
-      "source": "Square"
-    },
-    {
-      "squareId": "3nqYBTjmLFmcS4ADbmnwmXqb5bNZY",
-      "date": "2026-06-08",
-      "amount": 1000,
-      "category": "売上",
-      "sq_category": "coffee",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 1000,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "TODAY'S COFFEE"
-      ],
-      "description": "TODAY'S COFFEE",
       "source": "Square"
     }
   ]
