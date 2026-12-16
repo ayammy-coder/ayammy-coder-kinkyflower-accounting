@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:36:49.423120+09:00",
-  "count": 1307,
+  "updated_at": "2026-12-17T07:52:43.736562+09:00",
+  "count": 1303,
   "transactions": [
     {
       "squareId": "6C3Az01t2cDNZANCJCIZgptDcHUZY",
@@ -23694,79 +23694,6 @@
         "お花"
       ],
       "description": "観葉植物、お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "Zm7n2rubnpU76K33N2CuopNyP5QZY",
-      "date": "2026-06-19",
-      "amount": 7700,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 7700,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "P55OT4cdoNSLiY6L4dcqgcGlVOUZY",
-      "date": "2026-06-19",
-      "amount": 1650,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 1650,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "other",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "hir7LLsTKopXGrkffxp9sTQVSIdZY",
-      "date": "2026-06-19",
-      "amount": 2150,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 1650,
-        "coffee": 500,
-        "other": 0
-      },
-      "payment_method": "other",
-      "items": [
-        "お花",
-        "TODAY'S COFFEE"
-      ],
-      "description": "お花、TODAY'S COFFEE",
-      "source": "Square"
-    },
-    {
-      "squareId": "tQ3bVFP7ZpM2omQtW09wlB8Wm57YY",
-      "date": "2026-06-19",
-      "amount": 3630,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 3630,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
       "source": "Square"
     }
   ]
