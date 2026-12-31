@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T08:51:45.936975+09:00",
-  "count": 1448,
+  "updated_at": "2027-01-01T06:42:03.986369+09:00",
+  "count": 1444,
   "transactions": [
     {
       "squareId": "AZPDBOKuGGrhrMqOoX7Eqf2SuGOZY",
@@ -26261,82 +26261,6 @@
       "sq_category": "flower",
       "sq_breakdown": {
         "flower": 10000,
-        "coffee": 0,
-        "other": 0
-      },
-      "payment_method": "cash",
-      "items": [
-        "お花"
-      ],
-      "description": "お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "5iVvRHCqPzihjtnPB8vmb9tljjVZY",
-      "date": "2026-07-04",
-      "amount": 6700,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 5500,
-        "coffee": 0,
-        "other": 1200
-      },
-      "payment_method": "cash",
-      "items": [
-        "お花",
-        "お花",
-        "BANANA CAKE"
-      ],
-      "description": "お花、お花",
-      "source": "Square"
-    },
-    {
-      "squareId": "PZXvYmZWLh3Fj4mzvehqR0OZMYMZY",
-      "date": "2026-07-04",
-      "amount": 800,
-      "category": "売上",
-      "sq_category": "other",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 0,
-        "other": 800
-      },
-      "payment_method": "cash",
-      "items": [
-        "BANANA CAKE"
-      ],
-      "description": "BANANA CAKE",
-      "source": "Square"
-    },
-    {
-      "squareId": "NATJjcr1z7LYfCRGuhNcsUsYL1HZY",
-      "date": "2026-07-04",
-      "amount": 7800,
-      "category": "売上",
-      "sq_category": "other",
-      "sq_breakdown": {
-        "flower": 0,
-        "coffee": 500,
-        "other": 7300
-      },
-      "payment_method": "other",
-      "items": [
-        "観葉植物",
-        "TODAY'S COFFEE",
-        "赤酒チャイ"
-      ],
-      "description": "観葉植物、TODAY'S COFFEE",
-      "source": "Square"
-    },
-    {
-      "squareId": "Z0YKgsZNFKSmRWzhZmwaxKZDg4JZY",
-      "date": "2026-07-04",
-      "amount": 330,
-      "category": "売上",
-      "sq_category": "flower",
-      "sq_breakdown": {
-        "flower": 330,
         "coffee": 0,
         "other": 0
       },
